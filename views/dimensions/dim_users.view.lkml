@@ -9,7 +9,7 @@ view: dim_users {
     hidden: yes
     sql: ${TABLE}.id ;;
   }
-
+# Test comment
   dimension: city {
     type: string
     description: "The city the user lives in."
